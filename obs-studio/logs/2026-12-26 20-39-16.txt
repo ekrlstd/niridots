@@ -1,0 +1,258 @@
+20:39:16.785: Platform: Wayland
+20:39:16.786: CPU Name: Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz
+20:39:16.786: CPU Speed: 4200.020MHz
+20:39:16.786: Physical Cores: 4, Logical Cores: 8
+20:39:16.786: Physical Memory: 31722MB Total, 21268MB Free
+20:39:16.786: Kernel Version: Linux 6.18.71
+20:39:16.786: Distribution: NixOS "26.05"
+20:39:16.786: Desktop Environment: niri (niri)
+20:39:16.786: Session Type: wayland
+20:39:16.787: Current Date/Time: 2026-12-26, 08:39:16 PM
+20:39:16.787: Browser Hardware Acceleration: true
+20:39:16.787: Qt Version: 6.11.3 (runtime), 6.11.3 (compiled)
+20:39:16.787: Portable mode: false
+20:39:16.845: OBS 32.1.2 (linux)
+20:39:16.845: ---------------------------------
+20:39:16.846: ---------------------------------
+20:39:16.846: audio settings reset:
+20:39:16.846: 	samples per sec: 48000
+20:39:16.846: 	speakers:        2
+20:39:16.846: 	max buffering:   960 milliseconds
+20:39:16.846: 	buffering type:  dynamically increasing
+20:39:16.848: ---------------------------------
+20:39:16.848: Initializing OpenGL...
+20:39:16.848: Using EGL/Wayland
+20:39:16.883: Initialized EGL 1.5
+20:39:16.901: Loading up OpenGL on adapter Intel Mesa Intel(R) UHD Graphics 620 (WHL GT2)
+20:39:16.901: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.1.8, shading language 4.60
+20:39:17.014: ---------------------------------
+20:39:17.014: video settings reset:
+20:39:17.014: 	base resolution:   1920x1080
+20:39:17.014: 	output resolution: 1280x720
+20:39:17.014: 	downscale filter:  Bicubic
+20:39:17.014: 	fps:               60/1
+20:39:17.014: 	format:            NV12
+20:39:17.014: 	YUV mode:          Rec. 709/Partial
+20:39:17.014: NV12 texture support enabled
+20:39:17.014: P010 texture support not available
+20:39:17.018: Audio monitoring device:
+20:39:17.018: 	name: Default
+20:39:17.018: 	id: default
+20:39:17.020: ---------------------------------
+20:39:17.023: Failed to load 'en-US' text for module: 'decklink-captions.so'
+20:39:17.025: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+20:39:17.026: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+20:39:17.026: Failed to initialize module 'decklink.so'
+20:39:17.291: [pipewire] Available capture sources:
+20:39:17.291: [pipewire]     - Monitor source
+20:39:17.291: [pipewire]     - Window source
+20:39:17.300: v4l2loopback not installed, virtual camera not registered
+20:39:17.303: [obs-browser]: Version 2.26.8
+20:39:17.303: [obs-browser]: CEF Version 127.0.6533.120 (runtime), 127.0.0-6533-fix-stutter-and-osr-extra-info.3042+g176b09c+chromium-127.0.6533.120 (compiled)
+20:39:17.761: VAAPI: API version 1.23
+20:39:17.790: VAAPI: Failed to initialize display in vaapi_device_h264_supported
+20:39:17.790: FFmpeg VAAPI H264 encoding not supported
+20:39:17.820: VAAPI: Failed to initialize display in vaapi_device_av1_supported
+20:39:17.820: FFmpeg VAAPI AV1 encoding not supported
+20:39:17.846: VAAPI: Failed to initialize display in vaapi_device_hevc_supported
+20:39:17.846: FFmpeg VAAPI HEVC encoding not supported
+20:39:17.873: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+20:39:17.873: 
+20:39:17.873: NVENC not supported
+20:39:17.873: Failed to initialize module 'obs-nvenc.so'
+20:39:17.944: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.3 | RPC Version: 1)
+20:39:17.944: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.3 | Qt version (run-time): 6.11.3
+20:39:17.944: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+20:39:17.951: [obs-websocket] [obs_module_load] Module loaded.
+20:39:17.960: [vlc-video]: VLC 3.0.24 Vetinari found, VLC video source enabled
+20:39:17.960: ---------------------------------
+20:39:17.960:   Loaded Modules:
+20:39:17.960:     vlc-video.so
+20:39:17.960:     text-freetype2.so
+20:39:17.960:     rtmp-services.so
+20:39:17.960:     obs-x264.so
+20:39:17.960:     obs-websocket.so
+20:39:17.960:     obs-webrtc.so
+20:39:17.960:     obs-vst.so
+20:39:17.960:     obs-transitions.so
+20:39:17.960:     obs-qsv11.so
+20:39:17.960:     obs-outputs.so
+20:39:17.960:     obs-libfdk.so
+20:39:17.960:     obs-filters.so
+20:39:17.960:     obs-ffmpeg.so
+20:39:17.960:     obs-browser.so
+20:39:17.960:     linux-v4l2.so
+20:39:17.960:     linux-pulseaudio.so
+20:39:17.960:     linux-pipewire.so
+20:39:17.960:     linux-jack.so
+20:39:17.960:     linux-capture.so
+20:39:17.960:     linux-alsa.so
+20:39:17.960:     image-source.so
+20:39:17.960:     frontend-tools.so
+20:39:17.960:     decklink-output-ui.so
+20:39:17.960:     decklink-captions.so
+20:39:17.960: ---------------------------------
+20:39:17.960: ---------------------------------
+20:39:17.960: Available Encoders:
+20:39:17.960:   Video Encoders:
+20:39:17.960: 	- ffmpeg_svt_av1 (SVT-AV1)
+20:39:17.960: 	- ffmpeg_aom_av1 (AOM AV1)
+20:39:17.960: 	- obs_x264 (x264)
+20:39:17.960:   Audio Encoders:
+20:39:17.960: 	- ffmpeg_aac (FFmpeg AAC)
+20:39:17.960: 	- ffmpeg_opus (FFmpeg Opus)
+20:39:17.960: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+20:39:17.960: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+20:39:17.960: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+20:39:17.960: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+20:39:17.960: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+20:39:17.960: 	- libfdk_aac (libfdk AAC)
+20:39:17.960: ==== Startup complete ===============================================
+20:39:18.003: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+20:39:18.004: All scene data cleared
+20:39:18.004: ------------------------------------------------
+20:39:18.024: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:39:18.024: Deduplication logic is being applied to all monitored sources.
+20:39:18.024: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.6) 15.0.0'
+20:39:18.024: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+20:39:18.024: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor' (default)
+20:39:18.024: [Loaded global audio device]: 'Desktop Audio'
+20:39:18.025: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.6) 15.0.0'
+20:39:18.025: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+20:39:18.025: pulse-input: Started recording from 'alsa_input.pci-0000_00_1f.3.analog-stereo' (default)
+20:39:18.025: [Loaded global audio device]: 'Mic/Aux'
+20:39:18.026: Switched to scene 'Scene'
+20:39:18.026: ------------------------------------------------
+20:39:18.026: Loaded scenes:
+20:39:18.026: - scene 'Scene':
+20:39:18.026: ------------------------------------------------
+20:39:18.102: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:39:18.102: Deduplication logic is being applied to all monitored sources.
+20:39:18.107: [rtmp-services plugin] Successfully updated file 'services.json' (version 296)
+20:39:18.107: [rtmp-services plugin] Successfully updated package (version 296)
+20:39:18.156: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:18.156: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:18.638: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+20:39:18.638: 
+20:39:18.681: adding 21 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Mic/Aux)
+20:39:18.681: 
+20:39:31.287: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:31.288: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:38.126: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:38.126: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:40.210: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:40.211: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:47.332: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:47.332: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:50.290: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:52.032: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0633469ee0 but 0x0 is focused
+20:39:52.032: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0633469ee0 but 0x0 is focused
+20:39:52.147: This plugin supports grabbing the mouse only for popup windows
+20:39:52.153: This plugin supports grabbing the mouse only for popup windows
+20:39:52.163: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:52.163: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:53.227: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a06338525a0 but 0x0 is focused
+20:39:53.227: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a06338525a0 but 0x0 is focused
+20:39:53.438: This plugin supports grabbing the mouse only for popup windows
+20:39:53.445: This plugin supports grabbing the mouse only for popup windows
+20:39:53.456: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:53.456: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:54.001: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a063352df60 but 0x0 is focused
+20:39:54.001: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a063352df60 but 0x0 is focused
+20:39:55.155: This plugin supports grabbing the mouse only for popup windows
+20:39:55.162: This plugin supports grabbing the mouse only for popup windows
+20:39:55.198: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:55.198: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:56.586: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a062f087770 but 0x0 is focused
+20:39:56.586: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a062f087770 but 0x0 is focused
+20:39:56.597: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:56.597: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:57.063: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a062f087770 but 0x0 is focused
+20:39:57.063: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a062f087770 but 0x0 is focused
+20:39:57.689: This plugin supports grabbing the mouse only for popup windows
+20:39:57.696: This plugin supports grabbing the mouse only for popup windows
+20:39:57.715: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:39:57.715: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:40:09.775: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:40:09.776: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:40:30.865: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:40:30.865: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:43:05.246: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:43:05.246: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x5a0632aa8420 but 0x0 is focused
+20:43:06.124: ==== Shutting down ==================================================
+20:43:06.136: pulse-input: Stopped recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+20:43:06.137: pulse-input: Got 9122 packets with 10946400 frames
+20:43:06.137: Deduplication logic stopped.
+20:43:06.137: pulse-input: Stopped recording from 'alsa_input.pci-0000_00_1f.3.analog-stereo'
+20:43:06.137: pulse-input: Got 9120 packets with 10944000 frames
+20:43:06.174: All scene data cleared
+20:43:06.174: ------------------------------------------------
+20:43:06.179: Tried to call obs_frontend_remove_event_callback with no callbacks!
+20:43:06.259: [obs-websocket] [obs_module_unload] Shutting down...
+20:43:06.260: Tried to call obs_frontend_remove_event_callback with no callbacks!
+20:43:06.260: [obs-websocket] [obs_module_unload] Finished shutting down.
+20:43:06.283: [Scripting] Total detached callbacks: 0
+20:43:06.283: Freeing OBS context data
+20:43:06.298: == Profiler Results =============================
+20:43:06.298: run_program_init: 1444.38 ms
+20:43:06.298:  ┣OBSApp::AppInit: 29.192 ms
+20:43:06.298:  ┃ ┗OBSApp::InitLocale: 3.631 ms
+20:43:06.298:  ┗OBSApp::OBSInit: 1332.48 ms
+20:43:06.298:    ┣obs_startup: 1.575 ms
+20:43:06.298:    ┗OBSBasic::OBSInit: 1272.92 ms
+20:43:06.298:      ┣OBSBasic::InitBasicConfig: 0.784 ms
+20:43:06.298:      ┣OBSBasic::ResetAudio: 0.188 ms
+20:43:06.298:      ┣OBSBasic::ResetVideo: 172.646 ms
+20:43:06.298:      ┃ ┗obs_init_graphics: 168.462 ms
+20:43:06.298:      ┃   ┗shader compilation: 111.987 ms
+20:43:06.298:      ┣OBSBasic::InitOBSCallbacks: 0.005 ms
+20:43:06.298:      ┣OBSBasic::InitHotkeys: 0.023 ms
+20:43:06.298:      ┣obs_load_all_modules2: 939.733 ms
+20:43:06.298:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+20:43:06.298:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+20:43:06.298:      ┃ ┣obs_init_module(decklink.so): 0.078 ms
+20:43:06.298:      ┃ ┣obs_init_module(frontend-tools.so): 86.065 ms
+20:43:06.298:      ┃ ┣obs_init_module(image-source.so): 0.005 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-alsa.so): 0.004 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-capture.so): 0.001 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-jack.so): 0.005 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-pipewire.so): 45.607 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.002 ms
+20:43:06.298:      ┃ ┣obs_init_module(linux-v4l2.so): 3.57 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-browser.so): 0.051 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-ffmpeg.so): 535.262 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-filters.so): 0.037 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-libfdk.so): 0.001 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-nvenc.so): 0.233 ms
+20:43:06.298:      ┃ ┃ ┗nvenc_check: 0.173 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-outputs.so): 0.004 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-qsv11.so): 21.75 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-transitions.so): 0.016 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-vst.so): 0.002 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-webrtc.so): 0.003 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-websocket.so): 6.746 ms
+20:43:06.298:      ┃ ┣obs_init_module(obs-x264.so): 0.001 ms
+20:43:06.298:      ┃ ┣obs_init_module(rtmp-services.so): 0.276 ms
+20:43:06.298:      ┃ ┣obs_init_module(text-freetype2.so): 0.008 ms
+20:43:06.298:      ┃ ┗obs_init_module(vlc-video.so): 2.832 ms
+20:43:06.298:      ┣OBSBasic::InitService: 1.283 ms
+20:43:06.298:      ┣OBSBasic::ResetOutputs: 0.744 ms
+20:43:06.299:      ┣OBSBasic::CreateHotkeys: 0.018 ms
+20:43:06.299:      ┣OBSBasic::InitPrimitives: 0.075 ms
+20:43:06.299:      ┗OBSBasic::Load: 61.36 ms
+20:43:06.299: obs_hotkey_thread(25 ms): min=0 ms, median=0.001 ms, max=0.031 ms, 99th percentile=0.003 ms, 100% below 25 ms
+20:43:06.299: audio_thread(Audio): min=0.006 ms, median=0.115 ms, max=0.564 ms, 99th percentile=0.264 ms
+20:43:06.299: obs_graphics_thread(16.6667 ms): min=0.035 ms, median=0.751 ms, max=67.884 ms, 99th percentile=1.194 ms, 99.9709% below 16.667 ms
+20:43:06.299:  ┣tick_sources: min=0 ms, median=0.017 ms, max=67.716 ms, 99th percentile=0.045 ms
+20:43:06.299:  ┣output_frame: min=0.027 ms, median=0.287 ms, max=1.562 ms, 99th percentile=0.464 ms
+20:43:06.299:  ┃ ┗gs_context(video->graphics): min=0.026 ms, median=0.285 ms, max=1.56 ms, 99th percentile=0.462 ms
+20:43:06.299:  ┃   ┣render_video: min=0.003 ms, median=0.062 ms, max=0.503 ms, 99th percentile=0.136 ms
+20:43:06.299:  ┃   ┃ ┗render_main_texture: min=0.003 ms, median=0.054 ms, max=0.481 ms, 99th percentile=0.119 ms
+20:43:06.299:  ┃   ┗gs_flush: min=0.018 ms, median=0.198 ms, max=1.431 ms, 99th percentile=0.322 ms
+20:43:06.299:  ┗render_displays: min=0.002 ms, median=0.391 ms, max=19.632 ms, 99th percentile=0.676 ms
+20:43:06.299: =================================================
+20:43:06.299: == Profiler Time Between Calls ==================
+20:43:06.299: obs_hotkey_thread(25 ms): min=25.016 ms, median=25.105 ms, max=29.373 ms, 99.9453% within ±2% of 25 ms (0% lower, 0.0547166% higher)
+20:43:06.299: obs_graphics_thread(16.6667 ms): min=10.917 ms, median=16.666 ms, max=67.892 ms, 99.8109% within ±2% of 16.667 ms (0.0945592% lower, 0.0945592% higher)
+20:43:06.299: =================================================
+20:43:06.307: Number of memory leaks: 0

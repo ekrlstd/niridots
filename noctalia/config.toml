@@ -9,7 +9,7 @@ enable_builtin_templates = true
 enable_community_templates = true
 
 [theme.templates.user.neovim]
-input_path = "/home/wef/.config/nvim/matugen-template.json"
+input_path = "/home/ekrlstd/.config/nvim/matugen-template.json"
 output_path = "$XDG_CONFIG_HOME/nvim/matugen.json"
 post_hook = "pkill -SIGUSR1 nvim"
 
@@ -17,4 +17,4 @@ post_hook = "pkill -SIGUSR1 nvim"
 enabled = true
 
 [wallpaper.default]
-path = "/home/wef/personal/media/wallpapers/fantasy-woods.jpg"
+path = "/home/ekrlstd/personal/media/wallpapers/fantasy-woods.jpg"

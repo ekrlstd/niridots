@@ -12,3 +12,5 @@ if status is-interactive
         starship init fish | source
     end
 end
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"

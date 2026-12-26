@@ -1,10 +1,11 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "primary": "#bfc7d9",
-    "on_primary": "#29313f",
+    "primary": "#bec7da",
+    "on_primary": "#28313f",
     "secondary": "#c4c6ce",
-    "on_secondary": "#2e3037",
+    "on_secondary": "#2d3037",
+    "tertiary": "#d8bfd2",
     "surface": "#131314",
     "on_surface": "#e4e2e3",
     "surface_variant": "#45474c",
@@ -34,8 +35,8 @@
       "light": "error"
     },
     "warning": {
-      "dark": "secondary",
-      "light": "secondary"
+      "dark": "tertiary",
+      "light": "tertiary"
     },
     "success": {
       "dark": "secondary",

@@ -4,9 +4,12 @@
 * stylelint-disable at-rule-no-unknown
 */
 
-@define-color accent_color #bfc7d9;
-@define-color accent_bg_color #bfc7d9;
-@define-color accent_fg_color #29313f;
+/* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
+@import url("noctalia-extensions.css");
+
+@define-color accent_color #bec7da;
+@define-color accent_bg_color #bec7da;
+@define-color accent_fg_color #28313f;
 
 @define-color destructive_bg_color #ffb4ab;
 @define-color destructive_fg_color #690005;
@@ -57,9 +60,9 @@
 @define-color theme_unfocused_selected_fg_color @accent_fg_color;
 
 :root {
-    --accent-color: #bfc7d9;
-    --accent-bg-color: #bfc7d9; 
-    --accent-fg-color: #29313f;
+    --accent-color: #bec7da;
+    --accent-bg-color: #bec7da; 
+    --accent-fg-color: #28313f;
 
     --destructive-bg-color: #ffb4ab;
     --destructive-fg-color: #690005;
@@ -95,13 +98,13 @@
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #090410;
-    --warning-fg-color: #7e7486;
-    --warning-color: #cfc2d6;
+    --warning-bg-color: #473645;
+    --warning-fg-color: #b69fb1;
+    --warning-color: #d8bfd2;
 
     --success-color: #c4c6ce;
-    --success-bg-color: #464950;
-    --success-fg-color: #b6b8c0;
+    --success-bg-color: #44474e;
+    --success-fg-color: #b3b5bd;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }
