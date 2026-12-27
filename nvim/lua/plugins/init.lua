@@ -37,7 +37,6 @@ return {
         "json-lsp",
         "pyright",
         "bash-language-server",
-        "marksman",
 
         -- Formatters ──────────────────────────────────────────────────────────
         "prettier",
