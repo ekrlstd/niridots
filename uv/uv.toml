@@ -1,0 +1,2 @@
+# Always use uv's own Python. The NixOS one cannot load prebuilt packages like numpy.
+python-preference = "only-managed"

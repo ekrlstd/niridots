@@ -11,6 +11,11 @@ if status is-interactive
     if test "$TERM" != dumb; and command -v starship >/dev/null 2>&1
         starship init fish | source
     end
+
+    # Switch Node version per project
+    if command -v fnm >/dev/null 2>&1
+        fnm env --use-on-cd --shell fish | source
+    end
 end
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
