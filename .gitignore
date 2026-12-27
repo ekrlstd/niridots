@@ -1,5 +1,6 @@
 zen/
-zen
-./zen/
-/obsidian
-discordptb
+obsidian/
+discordptb/
+gcloud/
+configstore/
+firebase/
