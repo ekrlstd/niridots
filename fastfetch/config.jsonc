@@ -20,6 +20,25 @@
     "localip",
     "battery",
     "break",
-    "colors",
+    "colors"
   ],
+  "logo": {
+    "color": {
+      "1": "#63c7da",
+      "2": "#63c6ce"
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "#bec7da",
+      "title": "#c4c6ce"
+    },
+    "percent": {
+      "color": {
+        "green": "#d8bfd2",
+        "yellow": "#bec7da",
+        "red": "#ffb4ab"
+      }
+    }
+  }
 }

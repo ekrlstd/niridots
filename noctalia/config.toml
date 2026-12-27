@@ -13,6 +13,12 @@ input_path = "/home/ekrlstd/.config/nvim/matugen-template.json"
 output_path = "$XDG_CONFIG_HOME/nvim/matugen.json"
 post_hook = "pkill -SIGUSR1 nvim"
 
+# Noctalia's community claude-code theme, with readable diff word highlights.
+# Keep the community "claude-code" template off: it writes the same file.
+[theme.templates.user.claude_code]
+input_path = "/home/ekrlstd/.config/noctalia/templates/claude-code.json"
+output_path = "~/.claude/themes/noctalia.json"
+
 [wallpaper]
 enabled = true
 
