@@ -146,7 +146,7 @@ window-rule {
 
     background-effect {
         blur true
-        xray false
+        xray true
         noise 0.02
         saturation 1.2
     }

@@ -43,3 +43,7 @@ base      = "#131314"
 mantle    = "#131314"
 crust     = "#131314"
 # <<< NOCTALIA STARSHIP PALETTE <<<
+
+# Hide the Google Cloud account from the prompt
+[gcloud]
+disabled = true
